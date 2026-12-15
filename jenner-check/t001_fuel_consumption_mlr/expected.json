@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-15T10:05:00Z",
+  "_captured_run_id": "r_d3f5b7360bcf4a0ba5569f18dcd9e8b5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.FUELC has 80 observations and 7 variables.",
+    "NOTE: The data set WORK.OUTLIERS has 74 observations and 7 variables.",
+    "NOTE: The data set WORK.TEST has 14 observations and 8 variables.",
+    "NOTE: The data set WORK.TESTING has 14 observations and 10 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

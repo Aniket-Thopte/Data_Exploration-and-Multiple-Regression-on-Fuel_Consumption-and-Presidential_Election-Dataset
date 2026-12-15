@@ -1,0 +1,1471 @@
+                                                   The Jenner System              09:59 Tuesday, December 15, 2026     1
+
+                                                      temp_     gas_
+                         Obs    distance    speed    outside    type    rain    sun    consume
+
+                           1       5.4        32         7        1       0      0       3.3
+                           2      10.5        42        10        1       0      0       3.6
+                           3      25.5        27        27        1       0      1       3.6
+                           4      16.0        43        19        1       0      0       3.6
+                           5      18.1        36        19        1       0      0       3.6
+                           6      11.9        33        19        1       0      0       3.7
+                           7      16.0        45        17        0       0      0       3.7
+                           8      25.9        39        21        1       0      0       3.7
+                           9      16.0        44        16        1       0      0       3.7
+                          10       5.5        33        28        1       0      1       3.7
+                          11      16.0        39        18        1       0      0       3.7
+                          12      16.6        49        17        0       0      0       3.7
+                          13      13.6        33        28        1       0      1       3.7
+                          14      16.0        42        17        0       0      0       3.8
+                          15      15.4        47        24        0       0      0       3.8
+                          16      21.0        37        21        0       0      0       3.8
+                          17      16.0        40         8        1       0      0       3.8
+                          18      16.0        41        12        0       0      0       3.8
+                          19      22.2        42        15        1       0      0       3.8
+                          20      16.0        42        11        1       0      0       3.8
+                          21      16.0        42         8        0       0      0       3.8
+                          22      16.0        45        19        1       0      0       3.8
+                          23      16.6        43        16        0       0      0       3.8
+                          24      16.7        44        23        1       0      1       3.8
+                          25      32.1        47        26        1       0      0       3.9
+                          26      12.9        36        14        0       0      0       3.9
+                          27      36.5        54        18        1       0      1       3.9
+                          28      17.2        35        16        0       0      0       3.9
+                          29       4.2        29        18        0       0      1       3.9
+                          30      16.0        42         8        1       0      0       3.9
+                          31      22.1        29        26        1       0      0       3.9
+                          32      16.5        43        17        0       0      0       3.9
+                          33      17.0        46        14        0       0      1       3.9
+                          34      24.5        50        15        0       0      1       3.9
+                          35      16.0        40        10        1       0      0       3.9
+                          36       9.7        42         8        1       0      0       3.9
+                          37      28.8        35        15        1       0      1       3.9
+                          38      16.0        35        18        1       0      0       3.9
+                          39      16.0        43        16        0       0      0       4.0
+                          40      12.5        51        13        1       0      0       4.0
+                          41      16.0        42        15        0       0      0       4.0
+                          42      16.8        46         8        0       0      0       4.0
+                          43      16.5        48        15        1       0      0       4.0
+                          44      37.2        45        20        1       0      1       4.0
+                          45      18.7        60        13        1       0      0       4.0
+                          46      34.8        28         4        1       0      0       4.0
+                          47      19.8        56        17        1       0      1       4.0
+                          48      16.3        35        23        1       0      0       4.0
+                          49      29.0        27        12        1       0      0       4.0
+                          50      16.0        43        21        1       0      0       4.0
+                          51      16.0        40        10        0       0      0       4.0
+                          52      22.9        29        21        0       0      0       4.0
+                          53      12.4        55         7        0       1      0       4.0
+                          54      24.8        56        11        1       0      0       4.0
+                          55      28.5        44        23        1       0      0       4.0
+                          56      15.4        45        24        0       0      0       4.1
+                          57      15.7        32        13        1       0      0       4.1
+                          58      12.4        57         9        0       0      0       4.1
+                          59      20.9        33        21        1       0      0       4.1
+                          60      39.0        61        16        1       0      0       4.1
+                          61      16.6        49        26        1       0      1       4.1
+                          62      11.8        37        10        0       0      0       4.1
+                          63      31.5        30        16        0       0      1       4.1
+                          64       7.4        25        18        1       0      1       4.1
+                          65       5.3        34         9        1       0      0       4.1
+                          66      25.9        43        24        1       0      0       4.1
+                          67      17.3        22        25        1       0      1       4.1
+                          68      16.6        48        30        1       0      1       4.1
+                          69      16.5        47        14        1       0      0       4.1
+                          70      14.3        26        20        1       0      0       4.1
+                          71      16.0        46        17        1       0      0       4.1
+                          72      16.0        45        15        1       0      0       4.1
+                          73      20.6        38        21        1       0      0       4.1
+                          74      12.6        33        17        1       0      0       4.1
+                          75      16.0        40        10        1       0      0       4.1
+                          76      12.1        43         4        1       0      0       4.2
+                          77      12.0        30        13        0       0      0       4.2
+                          78      16.6        52        15        1       1      0       4.2
+                          79      11.6        61         7        1       0      0       4.2
+                          80      12.5        57        11        1       0      0       4.2
+
+                                                   The Jenner System              09:59 Tuesday, December 15, 2026     2
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  distance
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean                   17.765    Sum Observations        1421.2
+                            Std Deviation      7.06318858    Variance            49.8886329
+                            Skewness           1.03978035    Kurtosis            1.42417507
+                            Uncorrected SS       29188.82    Corrected SS          3941.202
+                            Coeff Variation    39.7590126    Std Error Mean      0.78968849
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     17.76500     Std Deviation            7.06319
+                                 Median   16.00000     Variance                49.88863
+                                 Mode     16.00000     Range                   34.80000
+                                                       Interquartile Range      5.35000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  22.49621    Pr > |t|    <.0001
+                                    Sign           M        40    Pr >= |M|   <.0001
+                                    Signed Rank    S      1620    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.885531    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.238745    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  0.843391    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  4.049031    Pr > A-Sq   <0.0050
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max         39.00
+                                                 99%              39.00
+                                                 95%              33.45
+                                                 90%              28.65
+                                                 75% Q3           20.20
+                                                 50% Median       16.00
+                                                 25% Q1           14.85
+                                                 10%              11.70
+                                                 5%                6.45
+                                                 1%                4.20
+                                                 0% Min            4.20
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                            4.2       29         32.1       25
+                                            5.3       65         34.8       46
+                                            5.4        1         36.5       27
+                                            5.5       10         37.2       44
+                                            7.4       64         39.0       60
+
+
+                                                   The Jenner System              09:59 Tuesday, December 15, 2026     3
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  speed
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean                  41.3125    Sum Observations          3305
+                            Std Deviation      8.85122283    Variance            78.3441456
+                            Skewness           0.14386557    Kurtosis            -0.2816698
+                            Uncorrected SS         142727    Corrected SS         6189.1875
+                            Coeff Variation    21.4250477    Std Error Mean       0.9895968
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     41.31250     Std Deviation            8.85122
+                                 Median   42.00000     Variance                78.34415
+                                 Mode     42.00000     Range                   39.00000
+                                                       Interquartile Range     11.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   41.7468    Pr > |t|    <.0001
+                                    Sign           M        40    Pr >= |M|   <.0001
+                                    Signed Rank    S      1620    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.981599    Pr < W       0.3044
+                              Kolmogorov-Smirnov    D     0.093456    Pr > D       0.0837
+                              Cramer-von Mises      W-Sq  0.081446    Pr > W-Sq    0.2032
+                              Anderson-Darling      A-Sq  0.478469    Pr > A-Sq    0.2356
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max          61.0
+                                                 99%               61.0
+                                                 95%               57.0
+                                                 90%               54.5
+                                                 75% Q3            46.0
+                                                 50% Median        42.0
+                                                 25% Q1            35.0
+                                                 10%               29.0
+                                                 5%                27.0
+                                                 1%                22.0
+                                                 0% Min            22.0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                             22       67           57       58
+                                             25       64           57       80
+                                             26       70           60       45
+                                             27       49           61       60
+                                             27        3           61       79
+
+
+                                                   The Jenner System              09:59 Tuesday, December 15, 2026     4
+
+                                                The UNIVARIATE Procedure
+                                                Variable:  temp_outside
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean                  16.2125    Sum Observations          1297
+                            Std Deviation      6.01410526    Variance             36.169462
+                            Skewness           0.14471178    Kurtosis             -0.527332
+                            Uncorrected SS          23885    Corrected SS         2857.3875
+                            Coeff Variation    37.0954835    Std Error Mean      0.67239741
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     16.21250     Std Deviation            6.01411
+                                 Median   16.00000     Variance                36.16946
+                                 Mode     15.00000     Range                   26.00000
+                                                       Interquartile Range      9.00000
+
+                         Note: The mode displayed is the smallest of 2 modes with a count of 7.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  24.11148    Pr > |t|    <.0001
+                                    Sign           M        40    Pr >= |M|   <.0001
+                                    Signed Rank    S      1620    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.983379    Pr < W       0.3864
+                              Kolmogorov-Smirnov    D     0.061695    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.050363    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.359037    Pr > A-Sq   >0.2500
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max          30.0
+                                                 99%               30.0
+                                                 95%               26.5
+                                                 90%               24.5
+                                                 75% Q3            20.5
+                                                 50% Median        16.0
+                                                 25% Q1            11.5
+                                                 10%                8.0
+                                                 5%                 7.0
+                                                 1%                 4.0
+                                                 0% Min             4.0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                              4       76           26       61
+                                              4       46           27        3
+                                              7       79           28       10
+                                              7       53           28       13
+                                              7        1           30       68
+
+
+                                                   The Jenner System              09:59 Tuesday, December 15, 2026     5
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  gas_type
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean                   0.6875    Sum Observations            55
+                            Std Deviation       0.4664368    Variance            0.21756329
+                            Skewness            -0.824582    Kurtosis            -1.3545727
+                            Uncorrected SS             55    Corrected SS           17.1875
+                            Coeff Variation    67.8453532    Std Error Mean      0.05214922
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.687500     Std Deviation            0.46644
+                                 Median   1.000000     Variance                 0.21756
+                                 Mode     1.000000     Range                    1.00000
+                                                       Interquartile Range      1.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  13.18332    Pr > |t|    <.0001
+                                    Sign           M      27.5    Pr >= |M|   <.0001
+                                    Signed Rank    S       770    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.583187    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.436062    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  3.023384    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  16.928608    Pr > A-Sq   <0.0050
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max             1
+                                                 99%                  1
+                                                 95%                  1
+                                                 90%                  1
+                                                 75% Q3               1
+                                                 50% Median           1
+                                                 25% Q1               0
+                                                 10%                  0
+                                                 5%                   0
+                                                 1%                   0
+                                                 0% Min               0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                              0       77            1       75
+                                              0       63            1       76
+                                              0       62            1       78
+                                              0       58            1       79
+                                              0       56            1       80
+
+
+                                                   The Jenner System              09:59 Tuesday, December 15, 2026     6
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  rain
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean                    0.025    Sum Observations             2
+                            Std Deviation      0.15710998    Variance            0.02468354
+                            Skewness           6.20176391    Kurtosis            37.3964497
+                            Uncorrected SS              2    Corrected SS              1.95
+                            Coeff Variation    628.439901    Std Error Mean      0.01756543
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.025000     Std Deviation            0.15711
+                                 Median   0.000000     Variance                 0.02468
+                                 Mode     0.000000     Range                    1.00000
+                                                       Interquartile Range      0.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   1.42325    Pr > |t|    0.1586
+                                    Sign           M         1    Pr >= |M|   0.5000
+                                    Signed Rank    S       1.5    Pr >= |S|   0.5000
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.143671    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.538214    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  6.380092    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  29.993338    Pr > A-Sq   <0.0050
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max             1
+                                                 99%                  1
+                                                 95%                  0
+                                                 90%                  0
+                                                 75% Q3               0
+                                                 50% Median           0
+                                                 25% Q1               0
+                                                 10%                  0
+                                                 5%                   0
+                                                 1%                   0
+                                                 0% Min               0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                              0       80            0       77
+                                              0       79            0       79
+                                              0       77            0       80
+                                              0       76            1       53
+                                              0       75            1       78
+
+
+                                                   The Jenner System              09:59 Tuesday, December 15, 2026     7
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  sun
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean                      0.2    Sum Observations            16
+                            Std Deviation      0.40252368    Variance            0.16202532
+                            Skewness           1.52881592    Kurtosis            0.34527972
+                            Uncorrected SS             16    Corrected SS              12.8
+                            Coeff Variation    201.261842    Std Error Mean      0.04500352
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.200000     Std Deviation            0.40252
+                                 Median   0.000000     Variance                 0.16203
+                                 Mode     0.000000     Range                    1.00000
+                                                       Interquartile Range      0.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  4.444097    Pr > |t|    <.0001
+                                    Sign           M         8    Pr >= |M|   <.0001
+                                    Signed Rank    S        68    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.489774    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.490358    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  4.082992    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  21.175749    Pr > A-Sq   <0.0050
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max             1
+                                                 99%                  1
+                                                 95%                  1
+                                                 90%                  1
+                                                 75% Q3               0
+                                                 50% Median           0
+                                                 25% Q1               0
+                                                 10%                  0
+                                                 5%                   0
+                                                 1%                   0
+                                                 0% Min               0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                              0       80            1       61
+                                              0       79            1       63
+                                              0       78            1       64
+                                              0       77            1       67
+                                              0       76            1       68
+
+
+                                                   The Jenner System              09:59 Tuesday, December 15, 2026     8
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  consume
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean                  3.93375    Sum Observations         314.7
+                            Std Deviation      0.17713883    Variance            0.03137816
+                            Skewness           -0.7966357    Kurtosis            0.75398279
+                            Uncorrected SS        1240.43    Corrected SS          2.478875
+                            Coeff Variation    4.50305252    Std Error Mean      0.01980472
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     3.933750     Std Deviation            0.17714
+                                 Median   4.000000     Variance                 0.03138
+                                 Mode     4.100000     Range                    0.90000
+                                                       Interquartile Range      0.30000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  198.6269    Pr > |t|    <.0001
+                                    Sign           M        40    Pr >= |M|   <.0001
+                                    Signed Rank    S      1620    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.923310    Pr < W       0.0001
+                              Kolmogorov-Smirnov    D     0.170798    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  0.333697    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  1.986592    Pr > A-Sq   <0.0050
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max           4.2
+                                                 99%                4.2
+                                                 95%                4.2
+                                                 90%                4.1
+                                                 75% Q3             4.1
+                                                 50% Median         4.0
+                                                 25% Q1             3.8
+                                                 10%                3.7
+                                                 5%                 3.6
+                                                 1%                 3.3
+                                                 0% Min             3.3
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                            3.3        1          4.2       76
+                                            3.6        5          4.2       77
+                                            3.6        4          4.2       78
+                                            3.6        3          4.2       79
+                                            3.6        2          4.2       80
+
+                                                   The Jenner System              09:59 Tuesday, December 15, 2026     9
+
+                                                      temp_     gas_
+                         Obs    distance    speed    outside    type    rain    sun    consume
+
+                           1       5.4        32         7        1       0      0       3.3
+                           2      10.5        42        10        1       0      0       3.6
+                           3      25.5        27        27        1       0      1       3.6
+                           4      16.0        43        19        1       0      0       3.6
+                           5      18.1        36        19        1       0      0       3.6
+                           6      11.9        33        19        1       0      0       3.7
+                           7      16.0        45        17        0       0      0       3.7
+                           8      25.9        39        21        1       0      0       3.7
+                           9      16.0        44        16        1       0      0       3.7
+                          10       5.5        33        28        1       0      1       3.7
+                          11      16.0        39        18        1       0      0       3.7
+                          12      16.6        49        17        0       0      0       3.7
+                          13      13.6        33        28        1       0      1       3.7
+                          14      16.0        42        17        0       0      0       3.8
+                          15      15.4        47        24        0       0      0       3.8
+                          16      21.0        37        21        0       0      0       3.8
+                          17      16.0        40         8        1       0      0       3.8
+                          18      16.0        41        12        0       0      0       3.8
+                          19      22.2        42        15        1       0      0       3.8
+                          20      16.0        42        11        1       0      0       3.8
+                          21      16.0        42         8        0       0      0       3.8
+                          22      16.0        45        19        1       0      0       3.8
+                          23      16.6        43        16        0       0      0       3.8
+                          24      16.7        44        23        1       0      1       3.8
+                          25      12.9        36        14        0       0      0       3.9
+                          26      17.2        35        16        0       0      0       3.9
+                          27       4.2        29        18        0       0      1       3.9
+                          28      16.0        42         8        1       0      0       3.9
+                          29      22.1        29        26        1       0      0       3.9
+                          30      16.5        43        17        0       0      0       3.9
+                          31      17.0        46        14        0       0      1       3.9
+                          32      24.5        50        15        0       0      1       3.9
+                          33      16.0        40        10        1       0      0       3.9
+                          34       9.7        42         8        1       0      0       3.9
+                          35      28.8        35        15        1       0      1       3.9
+                          36      16.0        35        18        1       0      0       3.9
+                          37      16.0        43        16        0       0      0       4.0
+                          38      12.5        51        13        1       0      0       4.0
+                          39      16.0        42        15        0       0      0       4.0
+                          40      16.8        46         8        0       0      0       4.0
+                          41      16.5        48        15        1       0      0       4.0
+                          42      18.7        60        13        1       0      0       4.0
+                          43      19.8        56        17        1       0      1       4.0
+                          44      16.3        35        23        1       0      0       4.0
+                          45      29.0        27        12        1       0      0       4.0
+                          46      16.0        43        21        1       0      0       4.0
+                          47      16.0        40        10        0       0      0       4.0
+                          48      22.9        29        21        0       0      0       4.0
+                          49      12.4        55         7        0       1      0       4.0
+                          50      24.8        56        11        1       0      0       4.0
+                          51      28.5        44        23        1       0      0       4.0
+                          52      15.4        45        24        0       0      0       4.1
+                          53      15.7        32        13        1       0      0       4.1
+                          54      12.4        57         9        0       0      0       4.1
+                          55      20.9        33        21        1       0      0       4.1
+                          56      16.6        49        26        1       0      1       4.1
+                          57      11.8        37        10        0       0      0       4.1
+                          58       7.4        25        18        1       0      1       4.1
+                          59       5.3        34         9        1       0      0       4.1
+                          60      25.9        43        24        1       0      0       4.1
+                          61      17.3        22        25        1       0      1       4.1
+                          62      16.6        48        30        1       0      1       4.1
+                          63      16.5        47        14        1       0      0       4.1
+                          64      14.3        26        20        1       0      0       4.1
+                          65      16.0        46        17        1       0      0       4.1
+                          66      16.0        45        15        1       0      0       4.1
+                          67      20.6        38        21        1       0      0       4.1
+                          68      12.6        33        17        1       0      0       4.1
+                          69      16.0        40        10        1       0      0       4.1
+                          70      12.1        43         4        1       0      0       4.2
+                          71      12.0        30        13        0       0      0       4.2
+                          72      16.6        52        15        1       1      0       4.2
+                          73      11.6        61         7        1       0      0       4.2
+                          74      12.5        57        11        1       0      0       4.2
+
+                                                   The Jenner System              09:59 Tuesday, December 15, 2026    10
+
+                                               The SURVEYSELECT Procedure
+
+                                        Selection Method  Simple Random Sampling
+
+                                            Input Data Set         OUTLIERS
+                                            Random Number Seed     20200102
+                                            Sampling Rate          0.8     
+                                            Selection Probability  0.810811
+                                            Sampling Weight        1.233333
+                                            Output Data Set        SAMPLE1 
+                                                   The Jenner System              09:59 Tuesday, December 15, 2026    11
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  distance
+
+                                                        Moments
+
+                            N                          74    Sum Weights                 74
+                            Mean               16.3527027    Sum Observations        1210.1
+                            Std Deviation      5.14132393    Variance            26.4332118
+                            Skewness            0.2727395    Kurtosis            0.87214478
+                            Uncorrected SS       21718.03    Corrected SS        1929.62446
+                            Coeff Variation    31.4402092    Std Error Mean      0.59766677
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     16.35270     Std Deviation            5.14132
+                                 Median   16.00000     Variance                26.43321
+                                 Mode     16.00000     Range                   24.80000
+                                                       Interquartile Range      3.60000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   27.3609    Pr > |t|    <.0001
+                                    Sign           M        37    Pr >= |M|   <.0001
+                                    Signed Rank    S    1387.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.920855    Pr < W       0.0002
+                              Kolmogorov-Smirnov    D     0.197178    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  0.612145    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  2.876708    Pr > A-Sq   <0.0050
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max          29.0
+                                                 99%               29.0
+                                                 95%               25.9
+                                                 90%               24.5
+                                                 75% Q3            17.2
+                                                 50% Median        16.0
+                                                 25% Q1            13.6
+                                                 10%               11.6
+                                                 5%                 5.5
+                                                 1%                 4.2
+                                                 0% Min             4.2
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                            4.2       27         25.9        8
+                                            5.3       59         25.9       60
+                                            5.4        1         28.5       51
+                                            5.5       10         28.8       35
+                                            7.4       58         29.0       45
+
+
+                                                   The Jenner System              09:59 Tuesday, December 15, 2026    12
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  speed
+
+                                                        Moments
+
+                            N                          74    Sum Weights                 74
+                            Mean               41.0810811    Sum Observations          3040
+                            Std Deviation      8.50907132    Variance            72.4042947
+                            Skewness           0.12007272    Kurtosis            -0.1416764
+                            Uncorrected SS         130172    Corrected SS        5285.51351
+                            Coeff Variation     20.712871    Std Error Mean      0.98915945
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     41.08108     Std Deviation            8.50907
+                                 Median   42.00000     Variance                72.40429
+                                 Mode     42.00000     Range                   39.00000
+                                                       Interquartile Range     11.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   41.5313    Pr > |t|    <.0001
+                                    Sign           M        37    Pr >= |M|   <.0001
+                                    Signed Rank    S    1387.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.983556    Pr < W       0.4503
+                              Kolmogorov-Smirnov    D     0.097053    Pr > D       0.0839
+                              Cramer-von Mises      W-Sq  0.081306    Pr > W-Sq    0.2038
+                              Anderson-Darling      A-Sq  0.457808    Pr > A-Sq   >0.2500
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max            61
+                                                 99%                 61
+                                                 95%                 57
+                                                 90%                 52
+                                                 75% Q3              46
+                                                 50% Median          42
+                                                 25% Q1              35
+                                                 10%                 29
+                                                 5%                  27
+                                                 1%                  22
+                                                 0% Min              22
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                             22       61           56       50
+                                             25       58           57       54
+                                             26       64           57       74
+                                             27       45           60       42
+                                             27        3           61       73
+
+
+                                                   The Jenner System              09:59 Tuesday, December 15, 2026    13
+
+                                                The UNIVARIATE Procedure
+                                                Variable:  temp_outside
+
+                                                        Moments
+
+                            N                          74    Sum Weights                 74
+                            Mean               16.1756757    Sum Observations          1197
+                            Std Deviation      5.96188374    Variance            35.5440578
+                            Skewness           0.23487088    Kurtosis            -0.5732727
+                            Uncorrected SS          21957    Corrected SS        2594.71622
+                            Coeff Variation    36.8570925    Std Error Mean      0.69305491
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     16.17568     Std Deviation            5.96188
+                                 Median   16.00000     Variance                35.54406
+                                 Mode     15.00000     Range                   26.00000
+                                                       Interquartile Range     10.00000
+
+                         Note: The mode displayed is the smallest of 2 modes with a count of 7.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  23.33967    Pr > |t|    <.0001
+                                    Sign           M        37    Pr >= |M|   <.0001
+                                    Signed Rank    S    1387.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.979601    Pr < W       0.2759
+                              Kolmogorov-Smirnov    D     0.066637    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.054307    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.406523    Pr > A-Sq   >0.2500
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max            30
+                                                 99%                 30
+                                                 95%                 27
+                                                 90%                 24
+                                                 75% Q3              21
+                                                 50% Median          16
+                                                 25% Q1              11
+                                                 10%                  8
+                                                 5%                   7
+                                                 1%                   4
+                                                 0% Min               4
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                              4       70           26       56
+                                              7       73           27        3
+                                              7       49           28       10
+                                              7        1           28       13
+                                              8       40           30       62
+
+
+                                                   The Jenner System              09:59 Tuesday, December 15, 2026    14
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  gas_type
+
+                                                        Moments
+
+                            N                          74    Sum Weights                 74
+                            Mean               0.67567568    Sum Observations            50
+                            Std Deviation      0.47131725    Variance            0.22213995
+                            Skewness           -0.7661742    Kurtosis            -1.4530027
+                            Uncorrected SS             50    Corrected SS        16.2162162
+                            Coeff Variation    69.7549527    Std Error Mean      0.05478952
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.675676     Std Deviation            0.47132
+                                 Median   1.000000     Variance                 0.22214
+                                 Mode     1.000000     Range                    1.00000
+                                                       Interquartile Range      1.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  12.33221    Pr > |t|    <.0001
+                                    Sign           M        25    Pr >= |M|   <.0001
+                                    Signed Rank    S     637.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.589972    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.429988    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  2.716013    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  15.338650    Pr > A-Sq   <0.0050
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max             1
+                                                 99%                  1
+                                                 95%                  1
+                                                 90%                  1
+                                                 75% Q3               1
+                                                 50% Median           1
+                                                 25% Q1               0
+                                                 10%                  0
+                                                 5%                   0
+                                                 1%                   0
+                                                 0% Min               0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                              0       71            1       69
+                                              0       57            1       70
+                                              0       54            1       72
+                                              0       52            1       73
+                                              0       49            1       74
+
+
+                                                   The Jenner System              09:59 Tuesday, December 15, 2026    15
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  rain
+
+                                                        Moments
+
+                            N                          74    Sum Weights                 74
+                            Mean               0.02702703    Sum Observations             2
+                            Std Deviation      0.16326908    Variance            0.02665679
+                            Skewness           5.95472332    Kurtosis            34.3877315
+                            Uncorrected SS              2    Corrected SS        1.94594595
+                            Coeff Variation    604.095611    Std Error Mean      0.01897965
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.027027     Std Deviation            0.16327
+                                 Median   0.000000     Variance                 0.02666
+                                 Mode     0.000000     Range                    1.00000
+                                                       Interquartile Range      0.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  1.424001    Pr > |t|    0.1587
+                                    Sign           M         1    Pr >= |M|   0.5000
+                                    Signed Rank    S       1.5    Pr >= |S|   0.5000
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.151711    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.538712    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  5.876927    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  27.661440    Pr > A-Sq   <0.0050
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max             1
+                                                 99%                  1
+                                                 95%                  0
+                                                 90%                  0
+                                                 75% Q3               0
+                                                 50% Median           0
+                                                 25% Q1               0
+                                                 10%                  0
+                                                 5%                   0
+                                                 1%                   0
+                                                 0% Min               0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                              0       74            0       71
+                                              0       73            0       73
+                                              0       71            0       74
+                                              0       70            1       49
+                                              0       69            1       72
+
+
+                                                   The Jenner System              09:59 Tuesday, December 15, 2026    16
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  sun
+
+                                                        Moments
+
+                            N                          74    Sum Weights                 74
+                            Mean               0.17567568    Sum Observations            13
+                            Std Deviation       0.3831416    Variance            0.14679748
+                            Skewness           1.74000076    Kurtosis            1.05539669
+                            Uncorrected SS             13    Corrected SS        10.7162162
+                            Coeff Variation    218.095985    Std Error Mean      0.04453931
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.175676     Std Deviation            0.38314
+                                 Median   0.000000     Variance                 0.14680
+                                 Mode     0.000000     Range                    1.00000
+                                                       Interquartile Range      0.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  3.944284    Pr > |t|    0.0002
+                                    Sign           M       6.5    Pr >= |M|   0.0002
+                                    Signed Rank    S      45.5    Pr >= |S|   0.0002
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.461138    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.501033    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  4.037003    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  20.646781    Pr > A-Sq   <0.0050
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max             1
+                                                 99%                  1
+                                                 95%                  1
+                                                 90%                  1
+                                                 75% Q3               0
+                                                 50% Median           0
+                                                 25% Q1               0
+                                                 10%                  0
+                                                 5%                   0
+                                                 1%                   0
+                                                 0% Min               0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                              0       74            1       43
+                                              0       73            1       56
+                                              0       72            1       58
+                                              0       71            1       61
+                                              0       70            1       62
+
+
+                                                   The Jenner System              09:59 Tuesday, December 15, 2026    17
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  consume
+
+                                                        Moments
+
+                            N                          74    Sum Weights                 74
+                            Mean               3.92837838    Sum Observations         290.7
+                            Std Deviation        0.181712    Variance            0.03301925
+                            Skewness            -0.731885    Kurtosis            0.56130305
+                            Uncorrected SS        1144.39    Corrected SS        2.41040541
+                            Coeff Variation    4.62562375    Std Error Mean      0.02112359
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     3.928378     Std Deviation            0.18171
+                                 Median   4.000000     Variance                 0.03302
+                                 Mode     4.100000     Range                    0.90000
+                                                       Interquartile Range      0.30000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  185.9711    Pr > |t|    <.0001
+                                    Sign           M        37    Pr >= |M|   <.0001
+                                    Signed Rank    S    1387.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.927391    Pr < W       0.0004
+                              Kolmogorov-Smirnov    D     0.166778    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  0.288610    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  1.738285    Pr > A-Sq   <0.0050
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max           4.2
+                                                 99%                4.2
+                                                 95%                4.2
+                                                 90%                4.1
+                                                 75% Q3             4.1
+                                                 50% Median         4.0
+                                                 25% Q1             3.8
+                                                 10%                3.7
+                                                 5%                 3.6
+                                                 1%                 3.3
+                                                 0% Min             3.3
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                            3.3        1          4.2       70
+                                            3.6        5          4.2       71
+                                            3.6        4          4.2       72
+                                            3.6        3          4.2       73
+                                            3.6        2          4.2       74
+
+                                                   The Jenner System              09:59 Tuesday, December 15, 2026    18
+
+                                                            temp_     gas_
+                   Obs    Selected    distance    speed    outside    type    rain    sun    consume
+
+                     1        1          5.4        32         7        1       0      0       3.3
+                     2        1         10.5        42        10        1       0      0       3.6
+                     3        1         25.5        27        27        1       0      1       3.6
+                     4        1         16.0        43        19        1       0      0       3.6
+                     5        1         18.1        36        19        1       0      0       3.6
+                     6        1         11.9        33        19        1       0      0       3.7
+                     7        1         16.0        45        17        0       0      0       3.7
+                     8        1         25.9        39        21        1       0      0       3.7
+                     9        1         16.0        44        16        1       0      0       3.7
+                    10        1          5.5        33        28        1       0      1       3.7
+                    11        1         16.0        42        17        0       0      0       3.8
+                    12        1         16.0        40         8        1       0      0       3.8
+                    13        1         22.2        42        15        1       0      0       3.8
+                    14        1         16.0        42        11        1       0      0       3.8
+                    15        1         16.0        45        19        1       0      0       3.8
+                    16        1         16.6        43        16        0       0      0       3.8
+                    17        1         16.7        44        23        1       0      1       3.8
+                    18        1         12.9        36        14        0       0      0       3.9
+                    19        1         17.2        35        16        0       0      0       3.9
+                    20        1         16.0        42         8        1       0      0       3.9
+                    21        1         17.0        46        14        0       0      1       3.9
+                    22        1         24.5        50        15        0       0      1       3.9
+                    23        1         16.0        40        10        1       0      0       3.9
+                    24        1          9.7        42         8        1       0      0       3.9
+                    25        1         28.8        35        15        1       0      1       3.9
+                    26        1         16.0        35        18        1       0      0       3.9
+                    27        1         16.0        43        16        0       0      0       4.0
+                    28        1         12.5        51        13        1       0      0       4.0
+                    29        1         16.0        42        15        0       0      0       4.0
+                    30        1         16.8        46         8        0       0      0       4.0
+                    31        1         16.5        48        15        1       0      0       4.0
+                    32        1         18.7        60        13        1       0      0       4.0
+                    33        1         19.8        56        17        1       0      1       4.0
+                    34        1         29.0        27        12        1       0      0       4.0
+                    35        1         16.0        43        21        1       0      0       4.0
+                    36        1         16.0        40        10        0       0      0       4.0
+                    37        1         22.9        29        21        0       0      0       4.0
+                    38        1         12.4        55         7        0       1      0       4.0
+                    39        1         24.8        56        11        1       0      0       4.0
+                    40        1         28.5        44        23        1       0      0       4.0
+                    41        1         15.4        45        24        0       0      0       4.1
+                    42        1         15.7        32        13        1       0      0       4.1
+                    43        1         12.4        57         9        0       0      0       4.1
+                    44        1         16.6        49        26        1       0      1       4.1
+                    45        1         11.8        37        10        0       0      0       4.1
+                    46        1          7.4        25        18        1       0      1       4.1
+                    47        1          5.3        34         9        1       0      0       4.1
+                    48        1         17.3        22        25        1       0      1       4.1
+                    49        1         16.6        48        30        1       0      1       4.1
+                    50        1         16.5        47        14        1       0      0       4.1
+                    51        1         14.3        26        20        1       0      0       4.1
+                    52        1         16.0        46        17        1       0      0       4.1
+                    53        1         16.0        45        15        1       0      0       4.1
+                    54        1         20.6        38        21        1       0      0       4.1
+                    55        1         12.6        33        17        1       0      0       4.1
+                    56        1         16.0        40        10        1       0      0       4.1
+                    57        1         12.1        43         4        1       0      0       4.2
+                    58        1         12.0        30        13        0       0      0       4.2
+                    59        1         16.6        52        15        1       1      0       4.2
+                    60        1         11.6        61         7        1       0      0       4.2
+
+                                                   The Jenner System              09:59 Tuesday, December 15, 2026    19
+
+                                                            temp_     gas_
+                   Obs    Selected    distance    speed    outside    type    rain    sun    consume
+
+                     1        0         16.0        39        18        1       0      0       3.7
+                     2        0         16.6        49        17        0       0      0       3.7
+                     3        0         13.6        33        28        1       0      1       3.7
+                     4        0         15.4        47        24        0       0      0       3.8
+                     5        0         21.0        37        21        0       0      0       3.8
+                     6        0         16.0        41        12        0       0      0       3.8
+                     7        0         16.0        42         8        0       0      0       3.8
+                     8        0          4.2        29        18        0       0      1       3.9
+                     9        0         22.1        29        26        1       0      0       3.9
+                    10        0         16.5        43        17        0       0      0       3.9
+                    11        0         16.3        35        23        1       0      0       4.0
+                    12        0         20.9        33        21        1       0      0       4.1
+                    13        0         25.9        43        24        1       0      0       4.1
+                    14        0         12.5        57        11        1       0      0       4.2
+
+                                                   The Jenner System              09:59 Tuesday, December 15, 2026    20
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: consume                                               
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   6   0.10842   0.01807      0.50    0.8090
+                           Error                  53   1.93341   0.03648                    
+                           Corrected Total        59   2.04183                              
+
+                               Root MSE             0.19100    R-Square            0.0531
+                               Dependent Mean       3.93833    Adj R-Sq           -0.0541
+                               Coeff Var            4.84967
+
+                                                  Parameter Estimates                                  
+
+                                          Parameter  Standard                                  Variance
+                 Variable            DF    Estimate     Error   t Value  Pr > |t|  Tolerance  Inflation
+                 ------------  --------  ----------  --------  --------  --------  ---------  ---------
+                 Intercept            1     3.85089   0.17044     22.59    <.0001          .          0
+                 distance             1  0.00020653   0.00503      0.04    0.9674    0.90546    1.10441
+                 speed                1     0.00291   0.00308      0.94    0.3498    0.86438    1.15690
+                 temp_outside         1    -0.00150   0.00531     -0.28    0.7785    0.64940    1.53988
+                 gas_type             1    -0.02693   0.05545     -0.49    0.6292    0.97392    1.02677
+                 rain                 1     0.12049   0.14339      0.84    0.4045    0.91770    1.08968
+                 sun                  1     0.01219   0.07400      0.16    0.8698    0.74163    1.34838
+
+                                                Collinearity Diagnostics                                                
+
+                                                                    Proportion of Variation
+  Number  Eigenvalue  Condition Index   Intercept     distance       speed  temp_outside    gas_type      rain       sun
+--------  ----------  ---------------  ----------  -----------  ----------  ------------  ----------  --------  --------
+       1     4.87036          1.00000  0.00084462      0.00321     0.00140       0.00310     0.00918   0.00145   0.00781
+       2     1.01667          2.18872  0.00002897  8.123251E-7  0.00032802    0.00047997  0.00052023   0.74236   0.07769
+       3     0.72059          2.59978  0.00073335      0.00202     0.00128    0.00003245     0.00917   0.16187   0.65187
+       4     0.23702          4.53306     0.00272      0.02722     0.00719       0.01056     0.93925   0.01648   0.00105
+       5     0.07999          7.80288     0.00836      0.00128     0.13855       0.61663  0.00004548   0.04740   0.22217
+       6     0.06135          8.90966     0.02318      0.95346     0.06389       0.13717     0.01852   0.01121   0.00676
+       7     0.01402         18.63571     0.96412      0.01280     0.78736       0.23203     0.02330   0.01923   0.03265
+
+                                                   The Jenner System              09:59 Tuesday, December 15, 2026    21
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: consume                                               
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   5   0.09982   0.01996      0.56    0.7338
+                           Error                  54   1.94202   0.03596                    
+                           Corrected Total        59   2.04183                              
+
+                               Root MSE             0.18964    R-Square            0.0489
+                               Dependent Mean       3.93833    Adj R-Sq           -0.0392
+                               Coeff Var            4.81523
+
+                                                  Parameter Estimates                                  
+
+                                          Parameter  Standard                                  Variance
+                 Variable            DF    Estimate     Error   t Value  Pr > |t|  Tolerance  Inflation
+                 ------------  --------  ----------  --------  --------  --------  ---------  ---------
+                 Intercept            1     3.83306   0.16526     23.19    <.0001          .          0
+                 distance             1  0.00020588   0.00500      0.04    0.9673    0.90546    1.10441
+                 speed                1     0.00295   0.00306      0.96    0.3393    0.86506    1.15599
+                 temp_outside         1    -0.00170   0.00525     -0.32    0.7479    0.65322    1.53087
+                 rain                 1     0.12478   0.14210      0.88    0.3838    0.92120    1.08554
+                 sun                  1     0.01060   0.07340      0.14    0.8858    0.74309    1.34573
+
+                                               Collinearity Diagnostics                                          
+
+                                                                   Proportion of Variation
+        Number  Eigenvalue  Condition Index   Intercept    distance       speed  temp_outside      rain       sun
+      --------  ----------  ---------------  ----------  ----------  ----------  ------------  --------  --------
+             1     4.12219          1.00000     0.00124     0.00452     0.00196       0.00438   0.00240   0.01158
+             2     1.01490          2.01536  0.00001817  0.00000349  0.00027177    0.00063046   0.73654   0.08607
+             3     0.70635          2.41577     0.00120     0.00359     0.00200    0.00005058   0.18177   0.64146
+             4     0.08000          7.17846     0.00874     0.00106     0.13877       0.62026   0.04776   0.22285
+             5     0.06224          8.13846     0.02329     0.97874     0.05595       0.12214   0.00877   0.00671
+             6     0.01434         16.95632     0.96551     0.01210     0.80105       0.25254   0.02277   0.03133
+
+                                                   The Jenner System              09:59 Tuesday, December 15, 2026    22
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: consume                                               
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   4   0.09907   0.02477      0.70    0.5945
+                           Error                  55   1.94277   0.03532                    
+                           Corrected Total        59   2.04183                              
+
+                               Root MSE             0.18794    R-Square            0.0485
+                               Dependent Mean       3.93833    Adj R-Sq           -0.0207
+                               Coeff Var            4.77218
+
+                                                  Parameter Estimates                                  
+
+                                          Parameter  Standard                                  Variance
+                 Variable            DF    Estimate     Error   t Value  Pr > |t|  Tolerance  Inflation
+                 ------------  --------  ----------  --------  --------  --------  ---------  ---------
+                 Intercept            1     3.82876   0.16110     23.77    <.0001          .          0
+                 distance             1  0.00020154   0.00495      0.04    0.9677    0.90549    1.10437
+                 speed                1     0.00297   0.00303      0.98    0.3318    0.86630    1.15434
+                 temp_outside         1    -0.00133   0.00457     -0.29    0.7715    0.84940    1.17730
+                 rain                 1     0.12424   0.14078      0.88    0.3813    0.92183    1.08479
+
+                                               Collinearity Diagnostics                                     
+
+                                                                   Proportion of Variation
+             Number  Eigenvalue  Condition Index   Intercept    distance       speed  temp_outside      rain
+           --------  ----------  ---------------  ----------  ----------  ----------  ------------  --------
+                  1     3.85639          1.00000     0.00149     0.00524     0.00231       0.00637   0.00334
+                  2     0.96517          1.99889  0.00006170  0.00053662  0.00000116       0.00144   0.90261
+                  3     0.10121          6.17275     0.01040     0.00324     0.10073       0.67345   0.05906
+                  4     0.06247          7.85718     0.02556     0.97752     0.07386       0.09688   0.01202
+                  5     0.01477         16.15807     0.96249     0.01346     0.82309       0.22185   0.02297
+
+                                                   The Jenner System              09:59 Tuesday, December 15, 2026    23
+
+                                                temp_     gas_                                         predicted_
+       Obs    Selected    distance    speed    outside    type    rain    sun    consume      y_bar        err
+
+         1        0         16.0        39        18        1       0      0       3.7      4.52060      0.67338
+         2        0         16.6        49        17        0       0      0       3.7      4.31911      0.38330
+         3        0         13.6        33        28        1       0      1       3.7      4.41721      0.51439
+         4        0         15.4        47        24        0       0      0       3.8      4.17056      0.13731
+         5        0         21.0        37        21        0       0      0       3.8      4.10902      0.09549
+         6        0         16.0        41        12        0       0      0       3.8      4.71138      0.83061
+         7        0         16.0        42         8        0       0      0       3.8      4.84522      1.09248
+         8        0          4.2        29        18        0       0      1       3.9      5.51351      2.60343
+         9        0         22.1        29        26        1       0      0       3.9      4.00250      0.01051
+        10        0         16.5        43        17        0       0      0       3.9      4.44560      0.29767
+        11        0         16.3        35        23        1       0      0       4.0      4.38802      0.15056
+        12        0         20.9        33        21        1       0      0       4.1      4.19558      0.00914
+        13        0         25.9        43        24        1       0      0       4.1      3.54448      0.30860
+        14        0         12.5        57        11        1       0      0       4.2      4.66578      0.21695
+
+                                                   The Jenner System              09:59 Tuesday, December 15, 2026    24
+
+                                                  The MEANS Procedure
+
+                                           Analysis Variable : predicted_err
+
+                                                              Mean
+                                                      ------------
+                                                         0.5231308
+                                                      ------------
+
