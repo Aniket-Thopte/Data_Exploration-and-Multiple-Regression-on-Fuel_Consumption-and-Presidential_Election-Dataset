@@ -1,0 +1,184 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* data load: the original reads the CSV with proc import from a local path;
+5             here the first 80 rows of FuelConsumption-DATA.csv are inline */
+6          data fuelc;
+7          infile datalines dsd truncover;
+8          input distance speed temp_outside gas_type rain sun consume;
+9          datalines;
+90         ;
+91         run;
+
+NOTE: The data set WORK.FUELC has 80 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+92         proc print data=fuelc;
+93         run;
+
+NOTE: There were 80 observations read from the data set WORK.FUELC.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+94
+95         proc univariate data=fuelc normal plot;
+96         var distance speed temp_outside gas_type rain sun consume;
+97         run;
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.73 seconds
+      cpu time            0.72 seconds
+      
+
+98
+99         data outliers;
+100        set fuelc;
+101        if distance < 1 then delete;
+102        if distance > 29.8 then delete;
+103        run;
+
+NOTE: There were 80 observations read from the data set WORK.FUELC.
+NOTE: The data set WORK.OUTLIERS has 74 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+104        proc print data=outliers;
+105        run;
+
+NOTE: There were 74 observations read from the data set WORK.OUTLIERS.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+106
+107        proc surveyselect data=outliers
+108        samprate=0.8
+109        out=sample1
+110        outall method=srs;
+111        run;
+NOTE: PROCEDURE SURVEYSELECT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+112
+113        proc univariate data=outliers normal plot;
+114        var distance speed temp_outside gas_type rain sun consume;
+115        run;
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.69 seconds
+      cpu time            0.69 seconds
+      
+
+116
+117        data train;
+118        set sample1;
+119        if(Selected=1) then output;
+120        run;
+
+NOTE: There were 74 observations read from the data set WORK.SAMPLE1.
+NOTE: The data set WORK.TRAIN has 60 observations and 8 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+121        proc print data=train;
+122        run;
+
+NOTE: There were 60 observations read from the data set WORK.TRAIN.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+123
+124        data test;
+125        set sample1;
+126        if(Selected=0) then output;
+127        run;
+
+NOTE: There were 74 observations read from the data set WORK.SAMPLE1.
+NOTE: The data set WORK.TEST has 14 observations and 8 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+128        proc print data=test;
+129        run;
+
+NOTE: There were 14 observations read from the data set WORK.TEST.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+130
+131        proc reg data=train;
+132        model consume = distance speed temp_outside gas_type rain sun / tol vif collin;
+133        run;
+134
+135        proc reg data=train;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+136        model consume = distance speed temp_outside rain sun / tol vif collin;
+137        run;
+138
+139        proc reg data=train;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+140        model consume = distance speed temp_outside rain / tol vif collin;
+141        plot r.*p.;
+142        run;
+143
+144        data testing;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+145        set test;
+146        y_bar= (7.06682) + (-0.06723)*distance + (-0.01996)*speed + (-0.03845)*temp_outside + (0.58538)*rain;
+147        predicted_err=((consume-y_bar)**2);
+148        run;
+
+NOTE: There were 14 observations read from the data set WORK.TEST.
+NOTE: The data set WORK.TESTING has 14 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+149        proc print data=testing;
+150        run;
+
+NOTE: There were 14 observations read from the data set WORK.TESTING.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+151
+152        proc means data=testing Mean;
+153        var predicted_err;
+154        run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_fuel_consumption_mlr",
+  "source_file": "MLR on Fuel Consumption Dataset/CODE.sas",
+  "source_blob_sha": "3ecc024ea7292a816bd91449500dbfd233c1cbc7",
+  "source_commit": "bdec7bc0b4eda86603731508e073c284710f9d79",
+  "notes": "Full MLR script; only the proc import from a local network path was replaced by a datalines step holding the first 80 rows of FuelConsumption-DATA.csv. All PROC steps unchanged. surveyselect is unseeded so the train/test split varies between runs; only row counts are pinned."
+}
